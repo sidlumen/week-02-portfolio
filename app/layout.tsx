@@ -14,8 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "The Next App is Your Ideas",
-  description: "Everything you imagine is possible",
+  title: "Sidney Chiang — Portfolio",
+  description:
+    "Personal portfolio of Sidney Chiang, a CS student exploring full-stack development and AI applications.",
 };
 
 export default function RootLayout({
