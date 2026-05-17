@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import ProjectCard from "@/components/ProjectCard";
 
 const projects = [
   {
@@ -61,23 +62,12 @@ export default function ProjectsPage() {
 
       <div className="grid gap-6 sm:grid-cols-2">
         {visibleProjects.map((project) => (
-          <article
+          <ProjectCard
             key={project.id}
-            className="border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md transition"
-          >
-            <h2 className="text-xl font-semibold mb-2">{project.title}</h2>
-            <p className="text-gray-700 mb-4">{project.description}</p>
-            <div className="flex flex-wrap gap-2">
-              {project.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
-          </article>
+            title={project.title}
+            description={project.description}
+            tags={project.tags}
+          />
         ))}
       </div>
     </main>
