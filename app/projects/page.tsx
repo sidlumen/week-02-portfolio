@@ -42,17 +42,19 @@ export default function ProjectsPage() {
 
   return (
     <main className="max-w-5xl mx-auto px-6 py-16">
-      <h1 className="text-3xl font-bold mb-6">Projects</h1>
+      <h1 className="mb-6 bg-linear-to-r from-pink-500 to-sky-500 bg-clip-text text-3xl font-bold text-transparent">
+        Projects
+      </h1>
 
-      <div className="flex flex-wrap gap-2 mb-8">
+      <div className="mb-8 flex flex-wrap gap-2">
         {allTags.map((tag) => (
           <button
             key={tag}
             onClick={() => setActiveFilter(tag)}
-            className={`px-4 py-2 rounded-full text-sm font-medium transition ${
+            className={`rounded-full px-4 py-2 text-sm font-medium transition ${
               activeFilter === tag
-                ? "bg-blue-600 text-white"
-                : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+                ? "bg-linear-to-r from-pink-500 to-sky-500 text-white shadow-md shadow-pink-200/60"
+                : "bg-white/70 text-gray-700 ring-1 ring-pink-100 hover:bg-pink-50 hover:text-pink-700"
             }`}
           >
             {tag}

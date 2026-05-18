@@ -3,8 +3,11 @@ import Link from "next/link";
 export default function HomePage() {
   return (
     <main className="max-w-3xl mx-auto px-6 py-16">
-      <section className="border-b border-gray-200 pb-12">
-        <h1 className="text-5xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+      <section className="border-b border-pink-100 pb-12">
+        <span className="inline-block rounded-full bg-linear-to-r from-pink-100 to-sky-100 px-4 py-1 text-xs font-medium text-pink-700 ring-1 ring-pink-200/60">
+          ✦ Hello, welcome
+        </span>
+        <h1 className="mt-4 bg-linear-to-r from-pink-500 via-fuchsia-500 to-sky-500 bg-clip-text text-5xl font-bold tracking-tight text-transparent sm:text-6xl">
           Sidney Chiang
         </h1>
         <p className="mt-4 text-xl text-gray-600">
@@ -21,13 +24,13 @@ export default function HomePage() {
       <div className="mt-10 flex flex-wrap items-center gap-4 text-sm font-medium">
         <Link
           href="/projects"
-          className="rounded-full bg-gray-900 px-5 py-2.5 text-white transition-colors hover:bg-gray-700"
+          className="rounded-full bg-linear-to-r from-pink-500 to-sky-500 px-5 py-2.5 text-white shadow-md shadow-pink-200/60 transition-transform hover:-translate-y-0.5 hover:shadow-lg"
         >
           View My Work
         </Link>
         <Link
           href="/about"
-          className="rounded-full border border-gray-300 px-5 py-2.5 text-gray-900 transition-colors hover:border-gray-900"
+          className="rounded-full border border-sky-200 bg-white/70 px-5 py-2.5 text-sky-700 backdrop-blur transition-colors hover:border-sky-400 hover:text-sky-800"
         >
           About Me
         </Link>
